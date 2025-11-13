@@ -92,7 +92,7 @@ You'll be prompted to log in on first use. That's it! [Continue with Quickstart 
 ## Additional resources
 
 <CardGroup>
-  <Card title="Build with the Agent SDK" icon="code-branch" href="https://docs.claude.com/enhttps://docs.claude.com/en/api/agent-sdk/overview">
+  <Card title="Build with the Agent SDK" icon="code-branch" href="https://docs.claude.com/en/docs/agent-sdk/overview">
     Create custom AI agents with the Claude Agent SDK
   </Card>
 
@@ -120,3 +120,4 @@ You'll be prompted to log in on first use. That's it! [Continue with Quickstart 
     Understand how Claude Code handles your data
   </Card>
 </CardGroup>
+
